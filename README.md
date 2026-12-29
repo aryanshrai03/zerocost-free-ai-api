@@ -927,8 +927,8 @@ Works in current Chrome, Edge, Firefox, and Safari (desktop and mobile), and any
 
 ---
 
-**ZEROCOST** · `zerocost-free-ai-tokens` · 252 free models · 73 providers · 531 zero-priced endpoints · 38 labs · snapshot 29 Dec 2026
+Snapshot 29 Dec 2026
 
-<sub>Free models. Zero dollars. One file. — If this saved you a search, share it with someone who pays for tokens.</sub>
+<sub>Free models. Zero dollars. One file. — If this saved you a search, share it with someone who pays for tokens and star the repo!</sub>
 
 </div>
