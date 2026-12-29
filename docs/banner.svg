@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="ZEROCOST — Free models. Zero dollars. 252 free models, 73 providers, 531 zero-priced endpoints, 38 labs and model families.">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#14150F" opacity=".2"/>
+    </pattern>
+    <path id="ring" d="M0,0 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/>
+  </defs>
+
+  <rect width="1280" height="420" fill="#F1ECDF"/>
+  <rect y="40" width="1280" height="316" fill="url(#dots)"/>
+
+  <!-- ticker -->
+  <rect width="1280" height="40" fill="#14150F"/>
+  <text x="56" y="25.5" font-family="'Courier New',Courier,monospace" font-weight="700" font-size="13.5" letter-spacing="1.6" fill="#F1ECDF">FREE MODELS <tspan fill="#C8F53F">•</tspan> ZERO DOLLARS <tspan fill="#C8F53F">•</tspan> SNAPSHOT 2026-12-29 <tspan fill="#C8F53F">•</tspan> SOURCE: MODELS.DEV</text>
+  <text x="1224" y="25.5" text-anchor="end" font-family="'Courier New',Courier,monospace" font-weight="700" font-size="13.5" letter-spacing="1.6" fill="#C8F53F">EDITION 2026.12</text>
+
+  <!-- brand -->
+  <g transform="translate(56 62)">
+    <rect x="3" y="3" width="62" height="40" rx="8" fill="#FF5A2A"/>
+    <rect width="62" height="40" rx="8" fill="#14150F"/>
+    <text x="31" y="28" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="23" fill="#C8F53F">$0</text>
+  </g>
+  <text x="132" y="90" font-family="'Courier New',Courier,monospace" font-weight="700" font-size="19" letter-spacing="2.2" fill="#14150F">ZEROCOST</text>
+  <text x="282" y="90" font-family="'Courier New',Courier,monospace" font-weight="700" font-size="13.5" letter-spacing="1.6" fill="#4A4B40">/ FREE MODEL ALMANAC</text>
+
+  <!-- headline -->
+  <text x="54" y="207" font-family="Georgia,'Times New Roman',serif" font-size="122" letter-spacing="-3" fill="#14150F">Free models.</text>
+  <rect x="54" y="285" width="668" height="38" fill="#C8F53F"/>
+  <text x="54" y="316" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="122" letter-spacing="-3" fill="#14150F">Zero dollars.</text>
+
+  <!-- seal -->
+  <g transform="translate(1096 190) rotate(-7)">
+    <circle cx="6" cy="6" r="114" fill="#14150F"/>
+    <circle r="114" fill="#C8F53F" stroke="#14150F" stroke-width="4"/>
+    <text font-family="'Courier New',Courier,monospace" font-weight="700" font-size="14" letter-spacing="2.2" fill="#14150F">
+      <textPath href="#ring" startOffset="0" textLength="575" lengthAdjust="spacing">ZERO COST • $0 INPUT • $0 OUTPUT • FREE MODELS • </textPath>
+    </text>
+    <circle r="68" fill="#14150F"/>
+    <text x="0" y="3" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="48" fill="#C8F53F">$0.00</text>
+    <text x="0" y="24" text-anchor="middle" font-family="'Courier New',Courier,monospace" font-weight="700" font-size="10.5" letter-spacing="1.4" fill="#F1ECDF">/ 1M TOKENS</text>
+  </g>
+
+  <!-- stats bar -->
+  <rect y="356" width="1280" height="64" fill="#14150F"/>
+  <g font-family="Georgia,'Times New Roman',serif" font-size="31" fill="#C8F53F">
+    <text x="56" y="389">252</text>
+    <text x="246" y="389">73</text>
+    <text x="520" y="389">531</text>
+    <text x="760" y="389">38</text>
+  </g>
+  <g font-family="'Courier New',Courier,monospace" font-weight="700" font-size="11.5" letter-spacing="1.5" fill="#F1ECDF" opacity=".88">
+    <text x="56" y="407">FREE MODELS</text>
+    <text x="246" y="407">PROVIDERS WITH FREE TIERS</text>
+    <text x="520" y="407">ZERO-PRICED ENDPOINTS</text>
+    <text x="760" y="407">LABS &amp; MODEL FAMILIES</text>
+  </g>
+  <g stroke="#F1ECDF" stroke-opacity=".22" stroke-width="1">
+    <line x1="220" y1="372" x2="220" y2="404"/>
+    <line x1="490" y1="372" x2="490" y2="404"/>
+    <line x1="730" y1="372" x2="730" y2="404"/>
+    <line x1="962" y1="372" x2="962" y2="404"/>
+  </g>
+  <text x="1224" y="391" text-anchor="end" font-family="'Courier New',Courier,monospace" font-weight="700" font-size="12" letter-spacing="1.6" fill="#C8F53F">ONE FILE • 100% OFFLINE</text>
+</svg>
